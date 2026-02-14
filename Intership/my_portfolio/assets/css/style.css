@@ -1,0 +1,517 @@
+body {
+    background-color: black;
+    width:100%;
+    height: 100%;
+
+}
+
+
+
+.left_block {
+    width : 20%;
+    max-width: 40%;
+    height: auto;
+    border: 2px solid yellow;
+    display: flex;
+    flex-direction: column; /* Aligns children vertically */
+    align-items: center; /*Centers children horizontally */
+    padding: 10px; /* Adds padding inside the block */
+    background-color: black;
+    margin-top: 15vh;
+    margin-left: 8vw;
+    border-radius: 10%;
+    margin-bottom: 10%;
+    word-wrap: break-word; /* Ensure text wraps within the block */
+    box-shadow: 0 0 20px rgba(255, 255, 0, 0.6);
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px rgba(255, 255, 0, 0.5);
+    }
+    to {
+        box-shadow: 0 0 20px rgba(255, 255, 0, 1);
+    }
+}
+
+
+.left_block h1 {
+    font-size: 123%;
+    margin : 10px 0;
+    color: white;  
+    /* margin-top: 10px;
+    margin-bottom: 10px;  
+     */
+}
+
+.separator {
+    width : 90%;
+    height: 0%;
+    border : 1px solid yellow;
+    margin-top: 8%;
+    margin-bottom: 8%;
+}
+
+.left_block h1 a{
+    text-decoration: none;
+    color: white;
+   
+}
+
+.myimage {
+    width : 50%;
+    height: 26vh;
+    border: 4px solid yellow;
+    /* position: absolute; */
+    background-image: url("C:/Users/rudre/OneDrive/Desktop/my website/assets/images/my_photo.jpg");
+    background-size: contain; /* Scales the background image to fit the block without cropping */
+    background-position: center; /* Centers the background image within the block */
+    background-repeat: no-repeat; /* Prevents the background image from repeating */
+    margin-bottom : 20px;
+    margin-top: 20px;
+    border-radius: 10%;
+
+}
+
+.icon {
+    color:yellow;
+    font-size: 3em;
+    padding-top: 8px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.myname {
+    text-align: center;
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column; /* Aligns children vertically */
+    /* align-items: center; Centers children horizontally */
+
+}
+
+.email {
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.email p {
+    font-size:  50%;
+    margin-top: 0;
+    padding: 0;
+}
+
+.email h1 {
+    display: flex;
+    flex-direction: column;
+   
+}
+
+.phonenumber {
+    display: flex;
+    flex-direction: row ;
+    padding : 0;
+}
+
+.phonenumber p {
+    font-size:10px;
+    color:white;
+    padding-top:0;
+    margin-top: 0;
+}
+
+.phonenumber i {
+    margin-top: 2%;
+}
+
+.dob {
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.dob p {
+    font-size: 50%;
+    padding-top: 0;
+    margin-top: 0;;
+}
+
+.addr {
+    display: flex;
+    flex-direction: row;
+}
+
+.addr p {
+    font-size: 50%;
+    padding-top: 0;
+    margin-top: 0;
+}
+
+.addr i {
+    margin-top: 2%;
+}
+
+.left_block h1 {
+    margin-bottom: 15%;
+}
+
+.mytag {
+    width : 5.1vw;
+    height: auto;
+    border : 2px solid yellow;
+    color:white;
+    border-radius: 20%;
+}
+
+.mytag p {
+ margin : 3%;
+}
+
+.container
+{
+    display: flex;
+}
+
+
+.right_block {
+    width : 50%;
+    max-width: 50%;
+    height: auto;
+    border: 2px solid yellow;
+    padding: 10px; /* Adds padding inside the block */
+    background-color: black;
+    margin-top: 15vh;
+    margin-left: 8vw;
+    border-radius: 10%;
+    margin-bottom: 10%;
+    margin-right: 0%;
+    word-wrap: break-word; /* Ensure text wraps within the block */
+    box-shadow: 0 0 20px rgba(255, 255, 0, 0.8);
+    animation: glow 1.5s infinite alternate;  
+    transition: left 1s ease-in-out;  
+    
+}
+
+
+/* Media query for smaller screens */
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+}
+
+/* Navigation bar styling */
+.navbar {
+    padding: 10px; /* Space inside the navbar around the content */
+    display: flex; /* Use flexbox to arrange the children (navbar items) */
+    justify-content: flex-end; /* Align items to the right end of the navbar */
+    align-items: center; /* Vertically center items inside the navbar */
+    width: 97%; /* Navbar takes up the full width of its container */
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    margin-top: 20px;
+    
+}
+
+.navbar-list {
+    list-style-type: none; /* Remove bullet points from the list items */
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+    display: flex; /* Arrange list items in a horizontal row */
+    
+}
+
+.navbar-item {
+    margin: 0 5px; /* Space between individual navbar items */
+    box-shadow: 0 0 20px rgba(255, 255, 0, 0.8);
+    animation: glow 1.5s infinite alternate;
+}
+
+.navbar-link {
+    background-color: #000000; /* Green background color for the button */
+    color: white; /* White text color */
+    border: 2px groove yellow; /* Remove default border */
+    padding: 10px 20px; /* Space inside the button (top/bottom and left/right) */
+    margin: 0; /* Remove default margin */
+    cursor: pointer; /* Change cursor to pointer when hovering over the button */
+    font-size: 16px; /* Font size for the button text */
+    border-radius: 5px; /* Rounded corners for the button */
+    text-decoration: none; /* Remove underline from anchor text */
+    display: block; /* Make button fill the list item */
+    text-align: center; /* Center the text inside the button */
+}
+
+.navbar-link:hover {
+    background-color: yellow; /* Change background color when hovering over the button */
+    color:red;
+}
+
+.navbar-link:active {
+    background-color: yellow; /* Change background color when the button is clicked */
+    color: red;
+}
+
+/* Content sections styling */
+.content-section {
+    display: none; /* Hide content sections by default */
+    padding: 20px; /* Space inside the content sections */
+    margin: 0%; /* Space above and below the content sections */
+    color: white;
+}
+
+.content-section h2 {
+    margin : 0px;
+}
+
+:target {
+    display: block; /* Show the content section that is targeted by the URL fragment (e.g., #about) */
+}
+
+
+/* General styling for the ordered list */
+.styled-list {
+    list-style: none; /* Remove default list styling */
+    padding: 0; /* Remove default padding */
+    margin: 0; /* Remove default margin */
+    position: relative; /* Position for pseudo-elements */
+}
+
+/* Styling for each list item */
+.styled-list li {
+
+    padding: 10px 20px; /* Padding around the list item */
+    margin: 20px 0; /* Space between each list item */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 18px; /* Font size */
+    position: relative; /* Position for pseudo-elements */
+}
+
+/* Custom dots and connecting lines for list items */
+.styled-list li::before {
+    content: ''; /* No text content */
+    width: 10px; /* Width of the dot */
+    height: 10px; /* Height of the dot */
+    background-color: yellow; /* Color of the dot */
+    border-radius: 50%; /* Make the dot round */
+    position: absolute; /* Position the dot absolutely */
+    left: -20px; /* Position the dot to the left of the list item */
+    top: 10px; /* Position the dot at the start of the list item */
+    z-index: 1; /* Ensure the dot is above the line */
+}
+
+.styled-list li::after {
+    content: ''; /* No text content */
+    width: 2px; /* Width of the connecting line */
+    height: calc(100% + 30px); /* Height of the connecting line */
+    background-color: yellow; /* Color of the connecting line */
+    position: absolute; /* Position the line absolutely */
+    left: -16px; /* Position the line to the left of the list item */
+    top: 0; /* Start the line from the top of the list item */
+}
+
+.styled-list li:last-child::after {
+    display: none; /* Hide the line after the last list item */
+}
+
+/* Optional: Additional styling for the entire list */
+.styled-list {
+    max-width: 600px; /* Maximum width of the list */
+    margin: 20px auto; /* Center the list horizontally */
+    padding-top: 0px; /* Padding inside the list container */
+    padding-left: 6.5%;
+    border-radius: 10px; /* Rounded corners for the list container */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+
+.resume-section {
+    padding: 0px;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+.resume-section h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.resume-section i {
+    color: white; /* Icon color */
+    margin-right: 10px; /* Space between icon and text */
+    padding: 10px;
+    background-color: #4b3a05; /* Background color of icon block */
+    border-radius: 5px; /* Rounded corners of icon block */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* 3D shadow effect */
+    transform: translateZ(0); /* Enhance 3D effect */
+}
+
+.resume-section ul {
+    list-style: none; /* Remove default list styling */
+    padding: 0;
+}
+
+.resume-section li {
+    margin-bottom: 10px;
+}
+
+.resume-section h3 {
+    padding-bottom: 0%;
+    margin-bottom: 0%;
+    margin-left: 6.5%;
+}
+
+.progress-container {
+    width: 100%;
+    background-color: #f3f3f3;
+    border-radius: 25px;
+    padding: 5px;
+    box-shadow: 0 3px 3px -5px #000000, 0 2px 5px #0000001a;
+}
+
+.progress-bar-10th {
+    width: 83.74%; /* This is where you set the percentage */
+    height: 10px;
+    background-color: yellow;
+    border-radius: 20px;
+    text-align: center;
+    line-height: 10px;
+    color: black;
+    font-weight: bold;
+    transition: width 0.3s;
+}
+
+.progress-bar-poly {
+    width: 73.26%; /* This is where you set the percentage */
+    height: 10px;
+    background-color: yellow;
+    border-radius: 20px;
+    text-align: center;
+    line-height: 10px;
+    color: black;
+    font-weight: bold;
+    transition: width 0.3s;
+}
+
+/* Styling for the input fields */
+.styled-input {
+    width: 45%; /* Adjust the width as needed */
+    padding: 10px;
+    margin-top: 10%;
+    margin-left: 0%;
+    background-color: #333; /* Black background */
+    color: white; /* White text */
+    border: 2px solid #555; /* Gray border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+    margin-right: 10px; /* Space between the inputs */
+    display: inline-block; /* Arrange in a line */
+}
+
+.styled-input:last-child {
+    margin-right: 0; /*Remove margin from the last input */
+}
+
+.styled-input::placeholder {
+    color: #bbb; /* Light gray placeholder text */
+}
+
+.styled-input:focus {
+    border-color: yellow; /* Yellow border on focus */
+    outline: none; /* Remove default outline */
+}
+
+.mycontact {
+    display: flex; /* Ensure the parent container has enough space */
+    justify-content: space-between; /* Space between the input fields */
+}
+
+.submit-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    margin-top: 5%;
+}
+
+.submit-btn:hover {
+    background-color: #45a049;
+}
+
+.tx {
+    width: 100%;
+}
+
+.myproject {
+    width: 20px;
+    height : 20px;
+    border: 2px solid yellow;
+}
+
+
+.styled-input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #444;
+    border: 2px solid #555;
+    border-radius: 5px;
+    font-size: 16px;
+    color: white;
+    box-sizing: border-box;
+}
+
+.styled-input::placeholder {
+    color: #bbb;
+}
+
+.styled-input:focus {
+    border-color: yellow;
+    outline: none;
+}
+
+.submit-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.submit-btn:hover {
+    background-color: #45a049;
+}
+
+.tenthms {
+    width:150px;
+    height:200px;
+    border: 2px solid yellow;
+    background-image: url('C:/Users/rudre/OneDrive/Desktop/my website/assets/Certificate/tenth_mark_sheet.jpg');
+    background-size: contain; /* Scales the background image to fit the block without cropping */
+    background-position: center; /* Centers the background image within the block */
+    background-repeat: no-repeat; /* Prevents the background image from repeating */
+    padding:10px;  
+    color:#000000;
+    margin: 30px;
+}
+
+a {
+    text-decoration:none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
